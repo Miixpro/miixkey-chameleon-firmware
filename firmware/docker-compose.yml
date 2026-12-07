@@ -1,0 +1,9 @@
+# Source build for the Ultra target. Output is written to firmware/objects/.
+services:
+  build-ultra:
+    build:
+      context: .
+    platform: linux/amd64
+    volumes:
+      - '../:/workdir:rw'
+    command: bash ./firmware/build.sh
